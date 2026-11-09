@@ -5,9 +5,7 @@
 - Can you describe your family setup back then?
 - Which subjects were your favorites or least favorites, and why?
 - Which teachers stood out to you, for better or worse?
-- Who were your friends or bullies, and what roles did they play?
 - Did you notice any early signs of ADHD/autism quirks or focus issues?
-- What childhood fears stuck with you the longest?
 - What hobbies, games, or milestones are you most proud of?
 - What were some of your first big joys or “penguin moments”?
 
@@ -35,7 +33,6 @@
 - Which classes or experiences shaped your later interests, especially tech?
 - Can you describe your social life—parties, dating, deep friendships?
 - What teen rebellions or moments of family support did you experience?
-- What jobs, sports, hobbies, or early tech/3D tinkering did you pursue?
 - How did stress, failures, or explorations of ADHD/autism play out?
 - What reflections did you have at graduation about your future dreams?
 
@@ -58,7 +55,6 @@
 - How did your perspective on family roles evolve as you entered young adulthood?
 
 ## Early Adulthood (18-25)
-- What happened right after high school—college, jobs, or other paths?
 - When and how did you start living independently or move out?
 - How and when did you meet Laicie, and what was that like?
 - How did your early career path lead you toward Truist?
@@ -82,7 +78,6 @@
 
 ### Family Life
 - How did expectations around parenting or spousal roles develop?
-- Were there key family milestones (e.g., anniversaries, family trips) that shaped your outlook?
 - How did family support evolve as your career and personal responsibilities grew?
 
 ## Current Life (35-Now)
@@ -94,8 +89,6 @@
 
 ### Family Life
 - How has your role as a parent or partner evolved in the past few years?
-- What family traditions or rituals are most meaningful now?
-- How do you manage family dynamics with aging parents or extended relatives?
 
 ## Trauma
 - What experiences felt normal at the time but may have been emotionally harmful or parentifying?
