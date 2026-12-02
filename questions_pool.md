@@ -32,7 +32,6 @@
 - How did you adjust to high school as a freshman?
 - Which classes or experiences shaped your later interests, especially tech?
 - Can you describe your social life—parties, dating, deep friendships?
-- What teen rebellions or moments of family support did you experience?
 - How did stress, failures, or explorations of ADHD/autism play out?
 - What reflections did you have at graduation about your future dreams?
 
@@ -69,7 +68,6 @@
 
 ## Mid-Adulthood (25-35)
 - Can you describe your first date with Laicie, the “Penguin” origin, and wedding details?
-- What have been the joys and challenges of early marriage?
 - How did Tillman’s birth and parenting bring wins and struggles?
 - How did you rise to project lead at Truist, and what that meant?
 - What deepening hobbies—like 3D printing or local LLMs—have you taken on?
