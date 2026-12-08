@@ -2,7 +2,6 @@
 
 ## Elementary (5-11)
 - What was your earliest memory of school or home life?
-- Can you describe your family setup back then?
 - Which subjects were your favorites or least favorites, and why?
 - Which teachers stood out to you, for better or worse?
 - Did you notice any early signs of ADHD/autism quirks or focus issues?
@@ -29,8 +28,6 @@
 - How did your responsibilities at home change as you entered adolescence?
 
 ## High School (14-18)
-- How did you adjust to high school as a freshman?
-- Which classes or experiences shaped your later interests, especially tech?
 - Can you describe your social life—parties, dating, deep friendships?
 - How did stress, failures, or explorations of ADHD/autism play out?
 - What reflections did you have at graduation about your future dreams?
@@ -50,7 +47,6 @@
 
 ### Family Life
 - How did living arrangements (on-campus, with family, etc.) affect family interactions?
-- Were there any key family moments (e.g., holidays, crises) during this period?
 - How did your perspective on family roles evolve as you entered young adulthood?
 
 ## Early Adulthood (18-25)
@@ -119,5 +115,4 @@
 
 ### Passions & Purpose
 - What passions and skills intersect for you, and how do they shape your path?
-- What legacy or impact do you hope to leave?
 - (Add more as we go if needed)
